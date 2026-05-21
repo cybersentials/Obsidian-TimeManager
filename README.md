@@ -1,15 +1,15 @@
-# ⏱️ Obsidian - (TimeManager)
+# Obsidian - (TimeManager)
 
 A personal productivity app built with React Native and Expo. Manage your event schedule, tasks, habits and daily activities in one place.
 
-## ✨ Features
+## Features
 
-- **📅 Schedule** - Add and manage your weekly class timetable with color-coded entries.
-- **✅ Tasks** - Track daily missions with completion status, strikethrough logic and smart due date labels.
-- **🔥 Habits** - Build long-term consistency with 7-day visual tracking, streak math and emoji customization.
-- **📊 Dashboard** - A centralized "Welcome" overview of today's events, remaining tasks and current habit streaks.
+- **Schedule** - Add and manage your weekly class timetable with color-coded entries.
+- **Tasks** - Track daily missions with completion status, strikethrough logic and smart due date labels.
+- **Habits** - Build long-term consistency with 7-day visual tracking, streak math and emoji customization.
+- **Dashboard** - A centralized "Welcome" overview of today's events, remaining tasks and current habit streaks.
 
-## 🛠 Tech Stack
+## Tech Stack
 
 - **Framework:** React Native + Expo
 - **Language:** TypeScript
@@ -17,7 +17,7 @@ A personal productivity app built with React Native and Expo. Manage your event 
 - **Persistence:** AsyncStorage (Local Data Saving)
 - **Navigation:** Expo Router (File-based Routing)
 
-## 🚀 Getting Started
+## Getting Started
 
 To get the engine running locally, follow these steps:
 
