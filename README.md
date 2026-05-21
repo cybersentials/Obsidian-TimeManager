@@ -6,7 +6,7 @@ A personal productivity app built with React Native and Expo. Manage your event 
 
 - **📅 Schedule** - Add and manage your weekly class timetable with color-coded entries.
 - **✅ Tasks** - Track daily missions with completion status, strikethrough logic and smart due date labels.
-- **🔥 Habits** - Build long-term consistency with 7-day visual tracking, streak math, and emoji customization.
+- **🔥 Habits** - Build long-term consistency with 7-day visual tracking, streak math and emoji customization.
 - **📊 Dashboard** - A centralized "Welcome" overview of today's events, remaining tasks and current habit streaks.
 
 ## 🛠 Tech Stack
